@@ -1,3 +1,18 @@
 <resources>
     <string name="app_name">Ketan_Chaurasiya-Task</string>
+
+
+    <string name="holdings">Holdings</string>
+    <string name="positions">Positions</string>
+
+
+
+    <string name="rupeeSymbol">₹ %s</string>
+    <string name="current_value">Current value*</string>
+    <string name="total_investment">Total investment*</string>
+    <string name="today_pl">Today\'s Profit &amp; Loss*</string>
+    <string name="profit_and_loss">Profit &amp; Loss*</string>
+    <string name="ltp_text">LTP:</string>
+    <string name="net_qty">NET QTY: </string>
+    <string name="p_and_l">P&amp;L: </string>
 </resources>
