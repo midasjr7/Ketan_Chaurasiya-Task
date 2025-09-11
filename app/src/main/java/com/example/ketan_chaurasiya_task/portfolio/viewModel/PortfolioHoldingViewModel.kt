@@ -2,16 +2,14 @@ package com.example.ketan_chaurasiya_task.portfolio.viewModel
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.example.ketan_chaurasiya_task.data.Data
-import com.example.ketan_chaurasiya_task.data.PortfolioSummary
 import com.example.ketan_chaurasiya_task.data.UserHolding
 import com.example.ketan_chaurasiya_task.data.calculatePortfolioSummary
 import com.example.ketan_chaurasiya_task.portfolio.ui.PortfolioHoldingScreenState
-import com.example.ketan_chaurasiya_task.remote.PortfolioApi
 import com.example.ketan_chaurasiya_task.repository.PortfolioRepository
 import com.example.ketan_chaurasiya_task.util.Result
 import com.example.ketan_chaurasiya_task.util.UIState
-import com.example.ketan_chaurasiya_task.util.UIState.*
+import com.example.ketan_chaurasiya_task.util.UIState.Error
+import com.example.ketan_chaurasiya_task.util.UIState.Success
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.CoroutineExceptionHandler
 import kotlinx.coroutines.SupervisorJob
