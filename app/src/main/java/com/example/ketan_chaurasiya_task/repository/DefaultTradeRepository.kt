@@ -4,8 +4,9 @@ import com.example.ketan_chaurasiya_task.data.UserHolding
 import com.example.ketan_chaurasiya_task.remote.PortfolioApi
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.flow
+import javax.inject.Inject
 
-class DefaultTradeRepository(private val api: PortfolioApi) : PortfolioRepository {
+class DefaultTradeRepository @Inject constructor(val api: PortfolioApi) : PortfolioRepository {
     override fun getUserPortfolio(): Flow<UserHolding?> {
         return flow {
             try {

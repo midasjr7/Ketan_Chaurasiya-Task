@@ -4,7 +4,7 @@ import com.example.ketan_chaurasiya_task.data.UserHolding
 import retrofit2.http.GET
 
 interface PortfolioApi {
-    @GET
+    @GET(".")
     suspend fun getPortfolio(): UserHolding
 
     companion object {
