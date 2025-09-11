@@ -1,9 +1,9 @@
 package com.example.ketan_chaurasiya_task.util
 
 sealed interface Result<T> {
-    class Loading<T>() : Result<Any?>
+    class Loading<T>() : Result<T>
 
-    class Success<T>(data: T) : Result<Any?>
+   data class Success<T>(val data: T) : Result<T>
 
-    class Error<T>(message: String, data: T? = null) : Result<Any?>
+   data class Error<T>(val message: String, val data: T? = null) : Result<T>
 }
